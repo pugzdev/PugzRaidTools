@@ -22,6 +22,10 @@ While grouped, group rearrangement and player marking require raid leader or rai
 
 ## Recent Release Highlights
 
+### 1.4.3 — PvP Slash Command Fix
+
+Raid Check now registers `/rt check` without reassigning Blizzard's shared slash command table, which could block `/pvp`.
+
 ### 1.4.2 — Raid Groups Usability
 
 Version 1.4.2 delivers a user-friendliness pass for Raid Groups without changing exact identity or best-effort sorting behavior.

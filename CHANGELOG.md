@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.3 - 2027-01-01
+
+### Fixed
+
+- Fixed a Raid Check registration issue that could prevent you from enabling PvP with `/pvp`. The `/rt check` shortcut still works alongside MRT.
+
 ## 1.4.2 - 2026-09-21
 
 ### Changed

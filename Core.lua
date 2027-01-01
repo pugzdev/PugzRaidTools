@@ -14,7 +14,7 @@ local function GetRuntimeAddonVersion()
     end
 end
 
-PRT.VERSION = GetRuntimeAddonVersion() or "1.4.2"
+PRT.VERSION = GetRuntimeAddonVersion() or "1.4.3"
 
 function PRT:GetVersionDisplayText()
     return "PugzRaidTools v" .. tostring(self.VERSION or "")

@@ -3286,7 +3286,8 @@ end
 
 function PRT:InstallRaidCheckRTSlash()
     if self._raidCheckRTSlashInstalled then return end
-    SlashCmdList = SlashCmdList or {}
+    -- Even assigning the same table back can taint Blizzard's slash dispatch.
+    if not SlashCmdList then return end
 
     local handlerKey, existingHandler
     for globalName, slashCommand in pairs(_G or {}) do
